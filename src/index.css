@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-surface-950 text-slate-300 antialiased;
+  font-feature-settings: 'ss01';
+}
+
+::selection {
+  @apply bg-emerald-500/30 text-emerald-100;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0f0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #242f29;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #33413a;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html,
+  body {
+    background: #0a0f0d !important;
+  }
+
+  header,
+  .no-print {
+    display: none !important;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  section {
+    min-height: auto !important;
+    padding-top: 28px !important;
+    padding-bottom: 28px !important;
+  }
+
+  #top > div {
+    min-height: auto !important;
+    padding: 28px 0 !important;
+  }
+
+  article,
+  article * {
+    break-inside: avoid;
+  }
+
+  a[href^='http']::after,
+  a[href^='mailto']::after {
+    content: ' (' attr(href) ')';
+    font-size: 10px;
+    color: #6ee7b7;
+  }
+
+  .animate-fade-up {
+    animation: none !important;
+  }
+}
