@@ -1,17 +1,64 @@
-<!doctype html>
-<html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%26%239969;%3C/text%3E%3C/svg%3E" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Портфолио начинающего Backend-разработчика: Python, PostgreSQL, C#. Поиск стажировки или позиции Junior-специалиста." />
-    <title>Исажанов Мерей — Backend-разработчик</title>
-    <meta property="og:image" content="https://bolt.new/static/og_default.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+# Сайт-портфолио — Исажанов Мерей
+
+Одностраничный сайт-портфолио начинающего Backend-разработчика (Python, PostgreSQL, C#).
+
+**Опубликованный сайт:** https://backend-developer-po-iz29.bolt.host
+
+## О проекте
+
+Портфолио создано для поиска стажировки или позиции Junior Backend-разработчика.
+Целевая аудитория — HR-специалисты, тимлиды и технические рекрутеры IT-компаний.
+
+### Разделы сайта
+
+- **Обо мне** — краткая информация, цели, карточка `profile.py` в терминальном стиле
+- **Навыки** — три категории: Hard skills, Soft skills, AI-грамотность
+- **Проекты** — три учебных проекта:
+  - Платформа аналитики KPI предприятия (Python, PostgreSQL)
+  - Telegram-бот техподдержки колледжа (pyTelegramBotAPI, PostgreSQL)
+  - Сервис прогноза погоды (FastAPI, OpenWeatherMap API, Telegram-бот)
+- **Контакты** — GitHub, Telegram, Email
+
+### Возможности
+
+- Тёмная тема с изумрудными акцентами
+- Адаптивный дизайн (телефон / планшет / десктоп)
+- Плавные анимации при прокрутке
+- Экспорт сайта в PDF (кнопка «PDF» в меню, с сохранением тёмной темы)
+
+## Технологии
+
+- React 18 + TypeScript
+- Vite
+- Tailwind CSS
+- lucide-react (иконки)
+
+## Запуск локально
+
+```bash
+npm install
+npm run dev
+```
+
+Сборка для продакшена:
+
+```bash
+npm run build
+```
+
+## Структура проекта
+
+```
+src/
+├── App.tsx                 # Корневой компонент
+├── data/portfolio.ts       # Все данные портфолио (текст, проекты, контакты)
+├── components/
+│   ├── Header.tsx          # Шапка, меню, первый экран
+│   ├── Sections.tsx        # Разделы «Обо мне», «Навыки», «Проекты»
+│   └── Contacts.tsx        # Контакты и подвал
+└── hooks/useReveal.ts      # Анимация появления при прокрутке
+```
+
+---
+
+Автор: Исажанов Мерей, студент 1 курса направления «Программное обеспечение» (Астана)
