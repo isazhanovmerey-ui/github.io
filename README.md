@@ -50,13 +50,13 @@ npm run build
 
 ```
 src/
-├── App.tsx                 # Корневой компонент
-├── data/portfolio.ts       # Все данные портфолио (текст, проекты, контакты)
+├── App.tsx                
+├── data/portfolio.ts      
 ├── components/
-│   ├── Header.tsx          # Шапка, меню, первый экран
-│   ├── Sections.tsx        # Разделы «Обо мне», «Навыки», «Проекты»
-│   └── Contacts.tsx        # Контакты и подвал
-└── hooks/useReveal.ts      # Анимация появления при прокрутке
+│   ├── Header.tsx          
+│   ├── Sections.tsx       
+│   └── Contacts.tsx       
+└── hooks/useReveal.ts     
 ```
 
 ---
